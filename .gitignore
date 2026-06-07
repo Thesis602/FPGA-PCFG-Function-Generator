@@ -1,0 +1,30 @@
+# Vivado generated outputs
+.Xil/
+*.jou
+*.log
+*.str
+*.pb
+*.wdb
+*.bit
+*.dcp
+*.rpt
+*.xpr
+
+# Vivado project directories
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+
+# Simulation/build artifacts
+*.vcd
+*.fst
+*.bak
+*.tmp
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp
